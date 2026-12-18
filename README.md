@@ -1,3 +1,7 @@
+# Fork note
+
+This is Arya's fork of [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search). The project, the hiring story, and the maintenance below belong to the upstream author. I did not write them.
+
 <p align="center">
   <img src="assets/mascot/pip_flight_loop.gif" alt="Pip, the courier bird" width="200">
 </p>
